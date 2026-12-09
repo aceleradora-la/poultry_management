@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': 'Poultry Management',
-    'version': '19.0.1.129.0',
+    'version': '19.0.1.130.0',
     'category': 'Agriculture',
     'summary': 'Granjas de huevos y pollos: lotes, producción, pesaje, sanidad y costos',
     'description': """
